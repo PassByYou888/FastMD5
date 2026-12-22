@@ -1,10 +1,10 @@
-
 ## What is this
 
 > **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
 
 implementation of the MD5 high performance algorithm with delphi
 
+---
 
 ## platform and architecture
 
@@ -17,14 +17,7 @@ compatible: https and openssl
 
 file support: greater than 4G
 
-
-
-## about author
-fastMD5 assembler algorithm by Maxim Masiutin
-
-https://github.com/maximmasiutin/MD5_Transform-x64
-
-
+---
 
 ## Advantages and Tech details
 The main advantage of this 64-bit version is that
@@ -59,10 +52,7 @@ on the following code by Peter Sawatzki.
 
 The original notice by Peter Sawatzki follows.
 
-
-
-
-
+---
 
 ## Usage delphi
 
@@ -83,11 +73,19 @@ https://github.com/PassByYou888/FastMD5/
 
 ---
 
+## Dependencies
+
+- This repository is a standalone project and declares no mandatory dependency on other repositories in the family; toolchains, third-party components, models and other build/runtime requirements are described in the corresponding sections above.
+
+---
+
 ## Technology Systems
 
 Classified by source files:
 
 - Core Library (S01)
+
+---
 
 ## Code Statistics
 
@@ -110,3 +108,10 @@ Classified by source files:
 - DeepSeek (deepseek-v4-pro daytime): about ¥2.45 ($0.34)
 - Claude (Claude Sonnet 5.5/5.6): about ¥5.27 ($0.74)
 - GPT (GPT-6.2 Sol): about ¥5.27 ($0.74)
+
+---
+
+## about author
+fastMD5 assembler algorithm by Maxim Masiutin
+
+https://github.com/maximmasiutin/MD5_Transform-x64

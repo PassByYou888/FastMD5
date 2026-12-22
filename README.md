@@ -78,3 +78,19 @@ https://github.com/PassByYou888/FastMD5/
 
 
 2018-1-27
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Core Library (S01)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 534
+- Physical lines: 808
+- Code files: 3
+- Language breakdown: ASM 415 (77.7%); Pascal 119 (22.3%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.

@@ -2,7 +2,7 @@
 
 本目录保存 `FastMD5` 涉及的第三方/参考组件许可全文与索引。根许可全文在仓库根目录 [`LICENSE`](../LICENSE)。
 
-- 根许可：`LGPL-3.0-or-later`（以根 `LICENSE` 为准）
+- 根许可：`MPL-2.0`（以根 `LICENSE` 为准）
 - 第三方清单：见 [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md)
 - 本轮识别到的组件：未从仓库树检出常见第三方组件关键字；以源文件头为准
 
